@@ -1,0 +1,219 @@
+/* Palette: Pink (#FFD1DC), Lavender (#E6E6FA), Mint (#E0FFF0), Peach (#FFE5B4) */
+body {
+    font-family: 'Quicksand', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #fff9fb;
+    color: #6d5d6e;
+    overflow-x: hidden;
+}
+
+header {
+    background: linear-gradient(135deg, #ffd1dc 0%, #e6e6fa 100%);
+    padding: 4rem 1rem;
+    text-align: center;
+    border-bottom: 8px solid #ffffff;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 2.8rem;
+    color: #b388eb;
+    text-shadow: 2px 2px 4px rgba(255,255,255,0.8);
+}
+
+nav {
+    background: rgba(255, 255, 255, 0.9);
+    backdrop-filter: blur(5px);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 4px 15px rgba(255, 182, 193, 0.1);
+}
+
+nav ul {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    padding: 15px;
+    margin: 0;
+}
+
+nav a {
+    color: #ff85a2;
+    text-decoration: none;
+    padding: 8px 25px;
+    font-weight: 700;
+    border-radius: 30px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    background: #ffd1dc;
+    color: white;
+}
+
+main {
+    max-width: 900px;
+    margin: 40px auto;
+    background: white;
+    padding: 40px;
+    border-radius: 40px;
+    box-shadow: 0 15px 40px rgba(255, 182, 193, 0.15);
+    min-height: 500px;
+    border: 1px solid #fff0f5;
+}
+
+.dashboard-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+    margin-top: 30px;
+}
+
+.card {
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 25px;
+    text-align: center;
+    border: 2px solid #ffe4e8;
+    cursor: pointer;
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.card:hover {
+    transform: scale(1.05);
+    background: #fff5f7;
+    border-color: #ffb1c1;
+    box-shadow: 0 10px 20px rgba(255, 182, 193, 0.2);
+}
+
+.materi-content h2 {
+    color: #ff85a2;
+    text-align: center;
+    font-size: 2rem;
+    margin-bottom: 30px;
+}
+
+.materi-body {
+    line-height: 1.8;
+    font-size: 1.1rem;
+}
+
+.highlight-box {
+    background: #f8f4ff;
+    border-left: 5px solid #b388eb;
+    padding: 15px;
+    margin: 20px 0;
+    border-radius: 10px;
+}
+
+.nav-buttons {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 50px;
+}
+
+.btn-nav {
+    background: #ffb1c1;
+    color: white;
+    border: none;
+    padding: 12px 35px;
+    border-radius: 50px;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 1rem;
+    box-shadow: 0 4px 10px rgba(255, 177, 193, 0.3);
+    transition: 0.3s;
+}
+
+.btn-nav:hover { background: #ff85a2; transform: translateY(-2px); }
+.btn-nav:disabled { background: #f0f0f0; color: #ccc; cursor: not-allowed; }
+
+.btn-restart {
+    background: #b388eb;
+    color: white;
+}
+
+footer {
+    text-align: center;
+    padding: 40px;
+    background: #fff0f5;
+    color: #a38b8b;
+}
+
+.fade-in { animation: fadeIn 0.6s ease-out; }
+@keyframes fadeIn { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
+/* Tambahkan di akhir file aqma.css */
+
+/* Layout Wrapper untuk membagi Kiri (Sidebar) & Kanan (Konten) */
+.main-layout {
+    display: flex;
+    max-width: 1200px;
+    margin: 30px auto;
+    gap: 25px;
+    padding: 0 20px;
+}
+
+.sidebar { width: 250px; flex-shrink: 0; }
+
+.sidebar-nav {
+    background: white;
+    padding: 20px;
+    border-radius: 25px;
+    box-shadow: 0 10px 30px rgba(255, 182, 193, 0.15);
+    position: sticky; /* Sidebar nempel saat di-scroll */
+    top: 20px;
+}
+
+.sidebar-header {
+    font-size: 0.8rem;
+    font-weight: bold;
+    color: #b388eb;
+    margin: 10px 0 10px 10px;
+    text-transform: uppercase;
+}
+
+.sidebar-nav ul { list-style: none; padding: 0; margin: 0; }
+
+.sidebar-nav a {
+    display: block;
+    padding: 12px 15px;
+    color: #6d5d6e;
+    text-decoration: none;
+    border-radius: 15px;
+    transition: 0.3s;
+    font-weight: 600;
+}
+
+.sidebar-nav a:hover { background: #fff0f5; color: #ff85a2; }
+
+.sidebar-divider { height: 1px; background: #ffd1dc; margin: 15px 10px; }
+
+.breadcrumb-container {
+    margin-bottom: 15px;
+    font-size: 0.85rem;
+    color: #a38b8b;
+    background: white;
+    padding: 10px 20px;
+    border-radius: 15px;
+    display: inline-block;
+}
+
+.content-wrapper { flex-grow: 1; }
+
+/* LAYOUT KHUSUS HP (MOBILE) */
+@media (max-width: 768px) {
+    .main-layout { flex-direction: column; }
+    .sidebar { width: 100%; }
+    .sidebar-nav {
+        position: relative;
+        top: 0;
+        display: flex;
+        overflow-x: auto; /* Menu bisa digeser ke samping di HP */
+        padding: 10px;
+        gap: 10px;
+    }
+    .sidebar-nav ul { display: flex; }
+    .sidebar-header, .sidebar-divider { display: none; }
+}
